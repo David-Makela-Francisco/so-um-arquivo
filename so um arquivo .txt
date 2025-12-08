@@ -3,8 +3,21 @@ Dedicação Profissional
 Dedico este trabalho aos meus professores e colegas que contribuírampara o aprofundamento dos meus conhecimentos sobre Git, 
 incentivando-me a crescer academicamente e profissionalmente.
 
+Git é um sistema de controlo de versões usado para guardar, acompanhar e gerir todas as alterações feitas num projeto — especialmente projetos de programação.
+
+Com o Git, você pode:
+
+controlar o histórico do seu código;
+
+voltar para versões anteriores se algo der errado;
+
+trabalhar em equipa sem perder arquivos;
+
+criar ramos (branches) para desenvolver novas funcionalidades sem mexer no código principal.
 
 
+📌 Definição técnica
 
-
-mmmmmnnnnnnnmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmmm
+Git é um sistema distribuído de controlo de versões que regista cada alteração do projeto em repositórios locais e remotos,
+ permitindo colaboração eficiente,
+ segurança e histórico completo.
